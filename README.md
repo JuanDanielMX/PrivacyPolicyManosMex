@@ -1,0 +1,2 @@
+# PrivacyPolicyManosMex
+Privacy policies

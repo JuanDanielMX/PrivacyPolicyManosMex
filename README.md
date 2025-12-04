@@ -1,202 +1,194 @@
-TÉRMINOS Y CONDICIONES - MANOSMEX
+TÉRMINOS Y CONDICIONES – MANOSMEX
 
 Última actualización: 22 de Noviembre de 2025
 
-================================================================================
+1. ACEPTACIÓN DE LOS TÉRMINOS
 
-# 1. ACEPTACIÓN DE LOS TÉRMINOS
+Al descargar, registrarse o utilizar ManosMex, el usuario acepta estos Términos y Condiciones.
+Si no está de acuerdo, debe dejar de usar la aplicación.
 
-Al descargar, registrarse o utilizar ManosMex, el usuario acepta plenamente los presentes Términos y Condiciones.
+2. DESCRIPCIÓN DEL SERVICIO
 
-Si no está de acuerdo, debe abstenerse de usar la aplicación.
+ManosMex es una plataforma que conecta a personas que requieren servicios físicos presenciales (como plomería, electricidad, reparación, construcción y más) con profesionales independientes.
 
-================================================================================
+ManosMex no presta los servicios, solo funciona como intermediario tecnológico para facilitar la comunicación y contratación entre usuarios.
 
-# 2. DESCRIPCIÓN DEL SERVICIO
-
-ManosMex es una aplicación de comercio de servicios básicos, destinada a facilitar la conexión entre usuarios que solicitan servicios y prestadores que los ofrecen.
-
-ManosMex no presta servicios directamente, solo funge como intermediario tecnológico.
-
-================================================================================
-
-# 3. REGISTRO DE USUARIO
+3. REGISTRO DE USUARIO
 
 Para crear una cuenta, el usuario debe proporcionar:
-• Nombre y apellidos
-• Profesión
-• Horarios disponibles
-• Experiencia laboral
-• Ubicación de trabajo
-• Correo electrónico
 
-El usuario declara que toda la información proporcionada es verdadera, completa y actualizada.
+Nombre y apellidos
 
-ManosMex puede suspender o eliminar cuentas con información falsa o fraudulenta.
+Profesión (en caso de prestador)
 
-================================================================================
+Horarios disponibles
 
-# 4. PERMISOS DEL DISPOSITIVO
+Experiencia laboral
 
-La aplicación requiere acceso a:
-• Cámara
-• Galería
-• Ubicación
+Ubicación de trabajo
 
-El usuario acepta estos permisos únicamente para fines funcionales dentro de la app.
+Correo electrónico
 
-================================================================================
+El usuario es responsable de proporcionar información real y actualizada.
+ManosMex puede suspender cuentas con datos falsos o fraudulentos.
 
-# 5. TRANSACCIONES, PAGOS Y COMISIONES
+4. PERMISOS DEL DISPOSITIVO
 
-Los clientes pueden contratar servicios dentro de la aplicación.
+La aplicación solicita acceso a:
 
-Por cada transacción completada, ManosMex retiene una comisión del 8%.
+Cámara
 
-Los pagos y datos bancarios son procesados por el proveedor externo Conekta.
+Galería
 
-ManosMex no almacena ni accede a información bancaria del usuario.
+Ubicación (GPS)
 
-================================================================================
+Estos permisos se solicitan únicamente para funciones necesarias: verificación de identidad, subir fotos y mostrar servicios cercanos.
+La ubicación no se comparte con terceros ajenos al servicio.
 
-# 6. POLÍTICAS DE CANCELACIÓN Y REEMBOLSOS
+5. PAGOS, TRANSACCIONES Y COMISIONES
 
-• Si el prestador aún no acepta el servicio, la cancelación no genera cargos.
-• Si ya fue aceptado, el prestador puede establecer sus condiciones de cancelación.
-• Los reembolsos aplican únicamente bajo las políticas de Conekta.
-• ManosMex no garantiza reembolsos y solo actúa como intermediario.
+Los usuarios pueden contratar servicios físicos del mundo real dentro de la aplicación.
 
-================================================================================
+Los pagos se procesan a través del proveedor externo Conekta, quien se encarga del manejo de datos bancarios.
+ManosMex no almacena información financiera ni tiene acceso a tarjetas.
 
-# 7. OBLIGACIONES DEL CLIENTE
+ManosMex retiene una comisión del 8% por transacción completada.
 
-El cliente debe:
-• Proporcionar información clara
-• Realizar el pago correspondiente
-• No solicitar servicios ilegales
-• No abusar del sistema de calificaciones
+Importante:
+ManosMex no vende bienes digitales ni contenidos digitales. Todos los pagos corresponden a servicios presenciales, por lo que no se utiliza In-App Purchase (IAP) de Apple.
 
-================================================================================
+6. CANCELACIONES Y REEMBOLSOS
 
-# 8. OBLIGACIONES DEL PRESTADOR
+Si el prestador no ha aceptado el servicio, la cancelación no genera cargos.
+
+Si el servicio ya fue aceptado, aplican las políticas del prestador.
+
+Los reembolsos se procesan únicamente conforme a las políticas de Conekta.
+
+ManosMex actúa solo como intermediario y no garantiza reembolsos.
+
+7. OBLIGACIONES DEL CLIENTE
+
+El usuario debe:
+
+Proporcionar información clara sobre el servicio
+
+Realizar el pago correspondiente
+
+No solicitar servicios ilegales
+
+No abusar del sistema de calificaciones
+
+8. OBLIGACIONES DEL PRESTADOR
 
 El prestador debe:
-• Cumplir con el servicio acordado
-• Mantener información real y actualizada
-• No publicar contenido engañoso
-• No incurrir en prácticas fraudulentas
 
-================================================================================
+Cumplir el servicio según lo acordado
 
-# 9. ACTIVIDADES PROHIBIDAS
+Mantener su información actualizada
+
+No publicar contenido o información falsa
+
+No cometer prácticas fraudulentas
+
+9. ACTIVIDADES PROHIBIDAS
 
 Queda prohibido:
-• Crear cuentas falsas
-• Suplantar identidad
-• Evadir pagos o comisiones
-• Publicar contenido ofensivo o ilegal
-• Manipular calificaciones
-• Intentar vulnerar la seguridad de la plataforma
 
-ManosMex puede suspender o eliminar cuentas por estas conductas.
+Crear cuentas falsas
 
-================================================================================
+Suplantar identidad
 
-# 10. SISTEMA DE CALIFICACIONES
+Manipular calificaciones
 
-Las opiniones deben ser honestas y basadas en experiencias reales.
+Evadir pagos o comisiones
 
-ManosMex puede eliminar calificaciones ofensivas o falsas.
+Publicar contenido ilegal u ofensivo
 
-================================================================================
+Intentar vulnerar la seguridad de la plataforma
 
-# 11. DISPUTAS ENTRE USUARIOS
+ManosMex puede suspender cuentas que incurran en estas conductas.
 
-Cualquier conflicto entre cliente y prestador debe resolverse entre las partes.
+10. CALIFICACIONES Y RESEÑAS
 
-ManosMex no es responsable por incumplimientos, daños o mala ejecución del servicio.
+Las reseñas deben basarse en experiencias reales.
+ManosMex puede eliminar calificaciones ofensivas o falsificadas.
 
-Solo puede intervenir como mediador informativo sin obligación de resolución.
+11. DISPUTAS ENTRE USUARIOS
 
-================================================================================
+Los conflictos entre cliente y prestador deberán resolverse entre ellos.
+ManosMex no es responsable por incumplimientos, daños o calidad del servicio.
+Puede intervenir de forma informativa, pero sin obligación de resolución.
 
-# 12. CONTENIDO DEL USUARIO
+12. CONTENIDO DEL USUARIO
 
-El usuario es responsable del contenido que suba.
+El usuario es responsable de todo contenido que publique.
 
-No está permitido publicar material:
-• Violento
-• Discriminatorio
-• Ilegal
-• Que infrinja derechos de autor
+No se permite material:
+
+Violento
+
+Discriminatorio
+
+Ilegal
+
+Protegido por derechos de autor sin permiso
 
 ManosMex puede eliminar contenido que viole estas reglas.
 
-================================================================================
+13. RETENCIÓN TEMPORAL DE PAGOS
 
-# 13. USO DE PAGOS Y RETENCIÓN TEMPORAL
+En casos sospechosos o investigaciones, los fondos pueden ser retenidos temporalmente por Conekta.
+El usuario será notificado.
 
-En casos sospechosos o bajo investigación, los fondos pueden ser retenidos temporalmente por Conekta.
+14. SUSPENSIÓN O CANCELACIÓN DE CUENTA
 
-El usuario será notificado si ocurre.
+ManosMex puede suspender o eliminar cuentas en casos de:
 
-================================================================================
+Fraude
 
-# 14. SUSPENSIÓN O CANCELACIÓN DE CUENTAS
+Incumplimiento de servicios
 
-ManosMex puede suspender o eliminar cuentas por:
-• Fraude
-• Cancelaciones excesivas
-• Incumplimiento
-• Reportes graves
-• Violaciones a estos términos
+Reportes graves
 
-================================================================================
+Violaciones a estos términos
 
-# 15. ELIMINACIÓN DE CUENTA Y DATOS
+15. ELIMINACIÓN DE CUENTA Y DATOS
 
-El usuario puede eliminar su cuenta desde la app.
+El usuario puede eliminar su cuenta directamente desde la app.
 
 Al hacerlo:
-• Se eliminan todos sus datos personales
-• Se borra su historial
-• La información no puede recuperarse
 
-================================================================================
+Se eliminan todos sus datos personales
 
-# 16. PRIVACIDAD Y PROTECCIÓN DE DATOS
+Se borran registros en los servidores y proveedores externos (como Firebase, si aplica)
+
+La eliminación es permanente y no puede revertirse
+
+16. PRIVACIDAD Y PROTECCIÓN DE DATOS
 
 ManosMex cumple con las leyes de protección de datos de México.
 
-La información se usa únicamente para:
-• Operación de la plataforma
-• Seguridad
-• Conexión entre usuarios
+Los datos se utilizan únicamente para:
 
-Los datos financieros son manejados exclusivamente por Conekta.
+Operación de la plataforma
 
-================================================================================
+Seguridad
 
-# 17. LEGISLACIÓN Y JURISDICCIÓN
+Conexión entre usuarios
 
-Estos términos se rigen bajo las leyes de México.
+Los datos financieros se manejan exclusivamente mediante Conekta.
 
-Cualquier conflicto se resolverá en tribunales competentes del país.
+17. LIMITACIÓN DE RESPONSABILIDAD
 
-================================================================================
+ManosMex no garantiza disponibilidad, exactitud o calidad de los servicios prestados por terceros.
+La app funciona únicamente como punto de contacto entre usuarios.
 
-# 18. MODIFICACIONES A LOS TÉRMINOS
+18. MODIFICACIONES DE LOS TÉRMINOS
 
-ManosMex puede actualizar estos términos sin previo aviso.
-
+ManosMex puede actualizar estos términos en cualquier momento.
 El uso continuo de la app implica la aceptación de los cambios.
 
-================================================================================
+19. CONTACTO
 
-# 19. CONTACTO Y SOPORTE
-
-Correo: manosapp2000@gmail.com
-
-================================================================================
-
-Gracias por utilizar ManosMex.
+Correo de soporte: manosapp2000@gmail.com
